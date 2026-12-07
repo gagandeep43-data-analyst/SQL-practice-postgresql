@@ -1,0 +1,7 @@
+CREATE TABLE products(
+	product_id INTEGER,
+	product_name VARCHAR(100),
+	category VARCHAR(50),
+	price NUMERIC(10,2),
+	stock_quantity INT
+);
